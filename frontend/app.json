@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Well-Being Wellness Center",
+    "slug": "well-being-wellness-center",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/wwc_official_logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/wwc_official_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8FCF8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "requireFullScreen": false,
+      "bundleIdentifier": "com.wellbeing.wellnesscoach"
+    },
+    "android": {
+      "package": "com.wellbeing.wellnesscoach",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0D3818",
+        "foregroundImage": "./assets/wwc_official_logo.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/wwc_official_logo.png"
+    }
+  }
+}
